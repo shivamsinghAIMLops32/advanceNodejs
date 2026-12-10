@@ -1,0 +1,16 @@
+{
+  "name": "@shivamsinghcseaiml/npm_pushed",
+  "version": "1.0.0",
+  "description": "A personal collection  of sorting algo",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
